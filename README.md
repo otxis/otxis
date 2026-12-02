@@ -9,6 +9,6 @@ soy **Sixto**, aspirante a ingeniero de sistemas y machine learning
 * Colaborar en proyectos fullstack
 
 **lenguaje y herramientas que uso(APRENDIENDO)**
-*PYTHON
-*RUST
-*HTML/CSS
+* PYTHON
+* RUST
+* HTML/CSS
