@@ -1,14 +1,14 @@
-## Hey there! 👋
+ **HOLA**
 
-I'm **Sixto**, an aspiring Systems Engineer and developer based in Cartagena, Colombia.
+soy **Sixto**, aspirante a ingeniero de sistemas y machine learning
 
-I enjoy turning ideas into functional, clean, and fast software—from minimalist web interfaces to geospatial mapping workflows and embedded electronics.
+**INTERESADO EN:**
 
-My main tech stack revolves **around Python, and Supabase**. Outside of web development, and low-level system optimization.
+* Desarollador de Webs
+* programacion 
+* Colaborar en proyectos fullstack
 
-I'm currently focused on shipping real-world projects like 
-
-**Fun Facts:**
-*  I have two Cat 
-*  Competitive gaming (and low-latency PC tweaker)
-*  Next milestone: Studying Systems Engineering & reaching C1 English
+**lenguaje y herramientas que uso(APRENDIENDO)**
+*PYTHON
+*RUST
+*HTML/CSS
