@@ -4,7 +4,7 @@ I'm **Sixto**, an aspiring Systems Engineer and developer based in Cartagena, Co
 
 I enjoy turning ideas into functional, clean, and fast software—from minimalist web interfaces to geospatial mapping workflows and embedded electronics.
 
-My main tech stack revolves around Python, and Supabase**. Outside of web development, and low-level system optimization.
+My main tech stack revolves **around Python, and Supabase**. Outside of web development, and low-level system optimization.
 
 I'm currently focused on shipping real-world projects like 
 
