@@ -10,5 +10,5 @@ I'm currently focused on shipping real-world projects like
 
 **Fun Facts:**
 *  I have two Cat 
-*  Competitive & retro gaming enthusiast (and low-latency PC tweaker)
+*  Competitive gaming (and low-latency PC tweaker)
 *  Next milestone: Studying Systems Engineering & reaching C1 English
