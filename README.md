@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**otxis/otxis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Sixto**, an aspiring Systems Engineer and developer based in Cartagena, Colombia.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into functional, clean, and fast software—from minimalist web interfaces to geospatial mapping workflows and embedded electronics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack revolves around **Next.js, JavaScript, HTML/CSS, Python, and Supabase**. Outside of web development, and low-level system optimization.
+
+I'm currently focused on shipping real-world projects like 
+
+**Fun Facts:**
+*  I have two Cat 
+*  Competitive & retro gaming enthusiast (and low-latency PC tweaker)
+*  Next milestone: Studying Systems Engineering & reaching C1 English
